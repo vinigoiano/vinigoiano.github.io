@@ -24,6 +24,37 @@
   setText("contact-email-label", config.contact.email);
   setText("current-year", new Date().getFullYear());
 
+  const whatsappFloat = document.getElementById("whatsapp-float");
+  const hero = document.querySelector(".hero");
+  const setFloatingContactVisible = (visible) => {
+    whatsappFloat.classList.toggle("is-visible", visible);
+    whatsappFloat.setAttribute("aria-hidden", String(!visible));
+    whatsappFloat.tabIndex = visible ? 0 : -1;
+  };
+  if ("IntersectionObserver" in window) {
+    const heroObserver = new IntersectionObserver(([entry]) => {
+      setFloatingContactVisible(!entry.isIntersecting);
+    }, { threshold: 0 });
+    heroObserver.observe(hero);
+  } else {
+    setFloatingContactVisible(true);
+  }
+
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll("main > section:not(.hero):not(.intro-strip)").forEach((section) => {
+      section.classList.add("reveal");
+      revealObserver.observe(section);
+    });
+  }
+
   const menuToggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".site-nav");
   const closeMenu = () => {
@@ -80,7 +111,7 @@
     const details = [
       ["Nome", formData.get("name")],
       ["Cidade", formData.get("city")],
-      ["Data", formData.get("date")],
+      ["Data", formatDate(formData.get("date"))],
       ["Tipo de evento", formData.get("eventType")]
     ].filter(([, value]) => String(value || "").trim());
     const message = details.length
@@ -88,6 +119,12 @@
       : defaultMessage;
     window.open(whatsappUrl(message), "_blank", "noopener,noreferrer");
   });
+
+  function formatDate(value) {
+    if (!value) return "";
+    const [year, month, day] = value.split("-").map(Number);
+    return new Intl.DateTimeFormat("pt-BR").format(new Date(year, month - 1, day));
+  }
 
   function createVideoCard(video, index) {
     const card = document.createElement("article");

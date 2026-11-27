@@ -4,7 +4,7 @@ window.VG_CONFIG = {
   contact: {
     whatsapp: "5564996585858",
     whatsappDisplay: "(64) 99658-5858",
-    email: "viniciusgoiano@gmail.com",
+    email: "viniciusogoiano@gmail.com",
     instagram: "https://www.instagram.com/vini.goiano/",
     instagramHandle: "@vini.goiano"
   },
@@ -24,7 +24,7 @@ window.VG_CONFIG = {
     },
     {
       title: "Repertório personalizado",
-      description: "Seleção alinhada com o contratante ao perfil da ocasião e do público."
+      description: "Seleção definida com o contratante conforme a ocasião e o perfil do público."
     }
   ]
 };

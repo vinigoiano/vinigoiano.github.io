@@ -9,11 +9,9 @@ Portfólio musical estático, independente do projeto VINIX, preparado para publ
 - URL: <https://vinigoiano.github.io/>
 - Caminhos de imagens, scripts, press kit e contato são relativos à raiz do domínio (`./`).
 
-### Ativar o Pages
+### GitHub Pages
 
-No repositório da organização, abra **Settings → Pages → Build and deployment** e selecione **GitHub Actions** como fonte. O workflow em `.github/workflows/pages.yml` publica a branch `main`.
-
-Depois de ativar, acione o workflow em **Actions → Deploy portfolio to GitHub Pages → Run workflow** ou faça um novo push. O primeiro deploy no repositório anterior ocorreu antes da transferência; habilite o Pages neste repositório da organização.
+O site é publicado na branch `main` pelo workflow `.github/workflows/pages.yml`. A fonte de publicação do repositório deve permanecer **Settings → Pages → Build and deployment → GitHub Actions**.
 
 ### Publicar alterações futuras
 
@@ -35,7 +33,7 @@ Edite [`data.js`](./data.js):
 - `videos`: adicione objetos `{ title, url, category, description, thumbnail }`. `url` aceita links YouTube (`watch`, `youtu.be`, `shorts`, `embed`), arquivos `.mp4`, `.webm`, `.ogg` ou outro link que será aberto em nova aba. `thumbnail` é opcional; coloque uma imagem do projeto em `assets/images/` e use, por exemplo, `./assets/images/video-capa.jpg`.
 - `repertoire`: edite os gêneros e descrições; a lista não contém nomes de músicas inventados.
 
-Para materiais promocionais, coloque o PDF em `assets/press-kit/press-kit-vini-goiano.pdf` ou ajuste os dois links correspondentes em `index.html`. Fotos adicionais podem ser adicionadas em `assets/images/`. O retrato usado no site veio da fotografia oficial presente no press kit enviado; o logo VG também veio dos materiais enviados.
+Para materiais promocionais, coloque o PDF em `assets/press-kit/press-kit-vini-goiano.pdf` ou ajuste os dois links correspondentes em `index.html`. A prévia leve da capa está em `assets/images/press-kit-cover.jpg`. Fotos adicionais podem ser adicionadas em `assets/images/`. O retrato usado no site veio da fotografia oficial presente no press kit enviado; o logo VG também veio dos materiais enviados.
 
 O cartão para celular está em `assets/contact/vini-goiano.vcf`. Atualize seus campos se mudar o telefone, e-mail ou Instagram e mantenha-os sincronizados com `data.js`.
 
