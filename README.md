@@ -4,12 +4,12 @@ Portfólio musical estático, independente do projeto VINIX, preparado para publ
 
 ## Publicação
 
-- Repositório: `viniciusbarross/vinigoiano`
+- Repositório: `viniciusbarross/vinigoiano.github.io`
 - Tipo: GitHub Pages de projeto
-- URL: <https://viniciusbarross.github.io/vinigoiano/>
-- Caminhos de imagens, scripts, press kit e contato são relativos à raiz do site (`./`), portanto funcionam no caminho `/vinigoiano/`.
+- URL: <https://viniciusbarross.github.io/vinigoiano.github.io/>
+- Caminhos de imagens, scripts, press kit e contato são relativos à raiz do site (`./`), portanto funcionam no caminho `/vinigoiano.github.io/`.
 
-O workflow em `.github/workflows/pages.yml` publica a versão da branch `main`. Nas configurações do repositório, habilite **Settings → Pages → Build and deployment → Source: GitHub Actions**. O repositório está privado; a publicação de GitHub Pages depende do plano da conta. Para Pages gratuito, torne este repositório público somente após confirmar que deseja publicar seu conteúdo e materiais.
+O workflow em `.github/workflows/pages.yml` publica a versão da branch `main` em cada push. O repositório é público. Se necessário, habilite **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
 ## Atualizar conteúdo
 
