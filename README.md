@@ -4,16 +4,16 @@ Portfólio musical estático, independente do projeto VINIX, preparado para publ
 
 ## Publicação
 
-- Repositório: `viniciusbarross/vinigoiano.github.io`
-- Tipo: GitHub Pages de projeto
-- URL: <https://viniciusbarross.github.io/vinigoiano.github.io/>
-- Caminhos de imagens, scripts, press kit e contato são relativos à raiz do site (`./`), portanto funcionam no caminho `/vinigoiano.github.io/`.
+- Repositório: `vinigoiano/vinigoiano.github.io`
+- Tipo: GitHub Pages de organização
+- URL: <https://vinigoiano.github.io/>
+- Caminhos de imagens, scripts, press kit e contato são relativos à raiz do domínio (`./`).
 
-### Ativar o Pages pela primeira vez
+### Ativar o Pages
 
-No repositório, abra **Settings → Pages → Build and deployment** e selecione **GitHub Actions** como fonte. Esta etapa é necessária uma vez; o workflow já está na branch `main`. O primeiro deploy tentou configurar o Pages antes dessa ativação e parou nessa etapa.
+No repositório da organização, abra **Settings → Pages → Build and deployment** e selecione **GitHub Actions** como fonte. O workflow em `.github/workflows/pages.yml` publica a branch `main`.
 
-Depois de ativar, acione o workflow em **Actions → Deploy portfolio to GitHub Pages → Run workflow** ou faça um novo push. O site será publicado pela branch `main`.
+Depois de ativar, acione o workflow em **Actions → Deploy portfolio to GitHub Pages → Run workflow** ou faça um novo push. O primeiro deploy no repositório anterior ocorreu antes da transferência; habilite o Pages neste repositório da organização.
 
 ### Publicar alterações futuras
 
