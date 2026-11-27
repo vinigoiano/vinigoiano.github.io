@@ -9,7 +9,23 @@ Portfólio musical estático, independente do projeto VINIX, preparado para publ
 - URL: <https://viniciusbarross.github.io/vinigoiano.github.io/>
 - Caminhos de imagens, scripts, press kit e contato são relativos à raiz do site (`./`), portanto funcionam no caminho `/vinigoiano.github.io/`.
 
-O workflow em `.github/workflows/pages.yml` publica a versão da branch `main` em cada push. O repositório é público. Se necessário, habilite **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+### Ativar o Pages pela primeira vez
+
+No repositório, abra **Settings → Pages → Build and deployment** e selecione **GitHub Actions** como fonte. Esta etapa é necessária uma vez; o workflow já está na branch `main`. O primeiro deploy tentou configurar o Pages antes dessa ativação e parou nessa etapa.
+
+Depois de ativar, acione o workflow em **Actions → Deploy portfolio to GitHub Pages → Run workflow** ou faça um novo push. O site será publicado pela branch `main`.
+
+### Publicar alterações futuras
+
+Na pasta local do projeto, salve suas alterações e execute:
+
+```sh
+git add -A
+git commit -m "Atualiza portfólio"
+git push
+```
+
+O commit cria uma versão local; o `git push` envia essa versão ao GitHub e inicia a publicação automática.
 
 ## Atualizar conteúdo
 
