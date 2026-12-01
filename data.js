@@ -8,7 +8,14 @@ window.VG_CONFIG = {
     instagram: "https://www.instagram.com/vini.goiano/",
     instagramHandle: "@vini.goiano"
   },
-  videos: [],
+  videos: [
+    {
+      title: "Apresentação ao vivo",
+      url: "https://youtube.com/shorts/sF6Ke89aZn4",
+      category: "YouTube Shorts",
+      description: "Momento de apresentação de Vini Goiano."
+    }
+  ],
   repertoire: [
     {
       title: "Sertanejo clássico",
