@@ -1,6 +1,5 @@
 // Edit este arquivo para atualizar contatos, vídeos, repertório e links do projeto.
 window.VG_CONFIG = {
-  vinixUrl: "https://viniciusbarross.github.io/vinix/",
   contact: {
     whatsapp: "5564996585858",
     whatsappDisplay: "(64) 99658-5858",

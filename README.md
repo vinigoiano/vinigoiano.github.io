@@ -29,7 +29,7 @@ O commit cria uma versão local; o `git push` envia essa versão ao GitHub e ini
 
 Edite [`data.js`](./data.js):
 
-- `contact`: WhatsApp, e-mail, Instagram e link da VINIX.
+- `contact`: WhatsApp, e-mail e Instagram.
 - `videos`: adicione objetos `{ title, url, category, description, thumbnail }`. `url` aceita links YouTube (`watch`, `youtu.be`, `shorts`, `embed`), arquivos `.mp4`, `.webm`, `.ogg` ou outro link que será aberto em nova aba. `thumbnail` é opcional; coloque uma imagem do projeto em `assets/images/` e use, por exemplo, `./assets/images/video-capa.jpg`.
 - `repertoire`: edite os gêneros e descrições; a lista não contém nomes de músicas inventados.
 

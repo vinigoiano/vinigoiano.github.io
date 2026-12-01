@@ -158,9 +158,6 @@ img { display: block; max-width: 100%; }
 .contact-card__label { color: var(--gold); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; }
 .contact-card strong { padding-right: 1.3rem; overflow-wrap: anywhere; font-family: var(--serif); font-size: 1.08rem; font-weight: 400; }
 .contact-card__arrow { position: absolute; top: 1.2rem; right: 1.2rem; color: var(--gold); }
-.vinix-note { display: flex; flex-direction: column; align-items: flex-start; gap: 1.2rem; padding: 2rem max(1.5rem, calc((100% - 1180px) / 2)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #151513; }
-.vinix-note .eyebrow { margin-bottom: .35rem; font-size: .6rem; }
-.vinix-note p:not(.eyebrow) { max-width: 570px; margin: 0; color: #d6d2c9; font-family: var(--serif); font-size: 1.15rem; }
 .site-footer { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .7rem 1rem; padding: 1.6rem 1.5rem 5.5rem; color: var(--muted); }
 .brand--footer { font-size: 1rem; }
 .brand--footer img { width: 34px; height: 34px; }
@@ -193,7 +190,6 @@ img { display: block; max-width: 100%; }
   .form-row { grid-template-columns: 1fr 1fr; gap: .8rem; }
   .contact-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-card { min-height: 160px; padding: 1.6rem; }
-  .vinix-note { flex-direction: row; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 2.3rem; }
   .site-footer { grid-template-columns: auto 1fr auto auto; padding: 1.7rem max(3rem, calc((100% - 1180px) / 2)); }
   .site-footer > p, .site-footer > small { grid-column: auto; }
   .site-footer > p { justify-self: center; }

@@ -17,7 +17,6 @@
   setLink("whatsapp-float", whatsappUrl(defaultMessage));
   setLink("contact-instagram", config.contact.instagram);
   setLink("contact-email", `mailto:${config.contact.email}`);
-  setLink("vinix-link", config.vinixUrl);
   setText("booking-phone-label", config.contact.whatsappDisplay);
   setText("contact-phone-label", config.contact.whatsappDisplay);
   setText("contact-instagram-label", config.contact.instagramHandle);
