@@ -140,6 +140,7 @@
       poster.alt = "";
       poster.loading = "lazy";
       poster.decoding = "async";
+      poster.addEventListener("error", () => poster.remove());
       stage.append(poster);
     }
     const playButton = document.createElement("button");

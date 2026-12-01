@@ -11,7 +11,19 @@ window.VG_CONFIG = {
   videos: [
     {
       title: "Apresentação ao vivo",
-      url: "https://youtube.com/shorts/sF6Ke89aZn4",
+      url: "https://www.youtube.com/shorts/vxTCy7nBJNo",
+      category: "YouTube Shorts",
+      description: "Momento de apresentação de Vini Goiano."
+    },
+    {
+      title: "Apresentação ao vivo",
+      url: "https://www.youtube.com/shorts/xNwU3yNz-4g",
+      category: "YouTube Shorts",
+      description: "Momento de apresentação de Vini Goiano."
+    },
+    {
+      title: "Apresentação ao vivo",
+      url: "https://www.youtube.com/shorts/MLzmWdsSHko",
       category: "YouTube Shorts",
       description: "Momento de apresentação de Vini Goiano."
     }
