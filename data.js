@@ -17,7 +17,7 @@ window.VG_CONFIG = {
     },
     {
       title: "Apresentação ao vivo",
-      url: "https://www.youtube.com/shorts/xNwU3yNz-4g",
+      url: "https://www.youtube.com/shorts/O_KHgSNehB0",
       category: "YouTube Shorts",
       description: "Momento de apresentação de Vini Goiano."
     },
